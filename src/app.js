@@ -1,6 +1,6 @@
 // Simple starter application.
 
-const APP_PORT = process.env.APP_PORT || process.env.PORT || 3000;
+const APP_PORT = process.env.APP_PORT || process.env.PORT || 8080;
 
 function main() {
   const message = "application started successfully";
