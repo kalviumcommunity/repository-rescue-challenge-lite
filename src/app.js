@@ -19,5 +19,6 @@ function main() {
   console.log("Fetch data response: " + JSON.stringify(data));
 }
 
-main();
+main();  
 
+   
