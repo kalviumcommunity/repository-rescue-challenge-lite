@@ -3,17 +3,18 @@
 
 const apiKey = "123456"; 
 function calc(a, b) { 
-  let x = a + b; 
-  let y = 0; 
-  return x; 
+  let x = a; 
+  let y = b;
+  var c=a+b;
+  return c; 
 } 
 function DoThing(n) { 
   var result = n; 
   var temp = n * 2; 
-  return result; 
+  return temp; 
 } 
 function fetchData() { 
-  const url = "http://localhost:8080"; 
+  const url = process.env.API_URL; 
   console.log("fetching from " + url + " with key " + apiKey); 
   return { ok: true }; 
 
