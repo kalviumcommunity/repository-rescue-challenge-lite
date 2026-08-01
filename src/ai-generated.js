@@ -13,7 +13,7 @@ function result(n) {
   return result; 
 } 
 function fetchData() { 
-  const url = "http://localhost:8080"; 
+  const url = API_URL;
   console.log("fetching from " + url + " with key " + apiKey); 
   return { ok: true }; 
 
