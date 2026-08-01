@@ -10,7 +10,7 @@ function calc(a, b) {
 
 function processNumber(n) {
   return n * 2;
-}
+}    
 
 function fetchData() {
   console.log(`fetching from ${apiUrl} with key ${apiKey}`);
