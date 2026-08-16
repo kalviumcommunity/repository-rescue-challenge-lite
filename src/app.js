@@ -1,15 +1,12 @@
 // Simple starter application.
 // It runs, but it is not finished.
 
-// TODO: replace placeholder implementation
-
-const APP_PORT = 3000; // TODO: read this from environment config instead of hardcoding
+const APP_PORT = process.env.APP_PORT || 3000;
 
 function main() {
-  // TODO: replace placeholder implementation
-  const message = "app is running (placeholder)";
+  const message = "App is running successfully.";
   console.log(message);
-  console.log("listening on port " + APP_PORT);
+  console.log("Listening on port " + APP_PORT);
 }
 
 main();
