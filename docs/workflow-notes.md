@@ -1,11 +1,16 @@
 # Workflow Notes
+All development happens on feature branches and don't push directly to main branch
 
-Just push directly to main.
+``git checkout -b feature/<description>``
 
-Everyone commits whenever they want.
+## To Commit
+It must be clear and descriptive commit messages and the commits must have a logical change
 
-No need for branches, code review slows us down.
+## Code review 
+all changes must be reviewd before merging
 
-Commit messages can be whatever, nobody reads them.
+## merging
 
-Merge conflicts? Just force push.
+the pull request to merge feature into main branch and no force push
+
+
