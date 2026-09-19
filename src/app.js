@@ -3,13 +3,16 @@
 
 // TODO: replace placeholder implementation
 
-const APP_PORT = 3000; // TODO: read this from environment config instead of hardcoding
+
+require('dotenv').config();
+
+const APP_PORT = process.env.APP_PORT || 8080;
+const API_URL = process.env.API_URL || "http://localhost:8080";
 
 function main() {
-  // TODO: replace placeholder implementation
-  const message = "app is running (placeholder)";
-  console.log(message);
-  console.log("listening on port " + APP_PORT);
+    const message = `App is running at ${API_URL}`;
+    console.log(message);
+    console.log("Listening on port " + APP_PORT);
 }
 
 main();
